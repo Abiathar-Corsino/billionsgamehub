@@ -18,11 +18,11 @@ document.addEventListener('DOMContentLoaded', () => {
     let isSequencing = false;
 
     // Audio Assets for KYC Gate
-    const soundHumanScan = new Audio('/src/assets/id-verified.mp3');
-    const soundHumanSuccess = new Audio('/src/assets/check-mark.mp3');
-    const soundBotScan = new Audio('/src/assets/id-verified.mp3');
-    const soundBotShutdown = new Audio('/src/assets/shutdown.mp3');
-    const soundEntry = new Audio("/src/assets/shouldn't-be.mp3");
+    const soundHumanScan = new Audio('/assets/id-verified.mp3');
+    const soundHumanSuccess = new Audio('/assets/check-mark.mp3');
+    const soundBotScan = new Audio('/assets/id-verified.mp3');
+    const soundBotShutdown = new Audio('/assets/shutdown.mp3');
+    const soundEntry = new Audio("/assets/shouldn't-be.mp3");
     soundEntry.loop = true;
 
     // Global Audio State
@@ -212,7 +212,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function completeVerification() {
         // Show checkmark and swap to masked profile
-        humanImg.src = '/src/assets/profile_human_with_mask.png';
+        humanImg.src = '/assets/profile_human_with_mask.png';
         successCheck.classList.remove('hidden');
         msg.textContent = 'IDENTITY CONFIRMED';
         msg.style.color = '#00C2FF';
@@ -307,43 +307,43 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // Preload Game Assets
     const snakeImg = new Image();
-    snakeImg.src = '/src/assets/profile_human_with_mask.png';
+    snakeImg.src = '/assets/profile_human_with_mask.png';
     const botImg = new Image();
-    botImg.src = '/src/assets/bot.png';
+    botImg.src = '/assets/bot.png';
     const playerImg = new Image();
-    playerImg.src = '/src/assets/profile_human.png';
+    playerImg.src = '/assets/profile_human.png';
     const powerupImg = new Image();
-    powerupImg.src = '/src/assets/check_with_circle_green.png';
+    powerupImg.src = '/assets/check_with_circle_green.png';
     const mazeBg = new Image();
-    mazeBg.src = '/src/assets/clean_game_background.png';
+    mazeBg.src = '/assets/clean_game_background.png';
     const zkImg = new Image();
-    zkImg.src = '/src/assets/billions_logo.png';
+    zkImg.src = '/assets/billions_logo.png';
     const scanOverlayImg = new Image();
-    scanOverlayImg.src = '/src/assets/billions_scanning.png';
+    scanOverlayImg.src = '/assets/billions_scanning.png';
     const checkImg = new Image();
-    checkImg.src = '/src/assets/check_with_circle_green.png';
+    checkImg.src = '/assets/check_with_circle_green.png';
     const verifiedImg = new Image();
-    verifiedImg.src = '/src/assets/identity_verified.png';
+    verifiedImg.src = '/assets/identity_verified.png';
     const basicBadgeImg = new Image();
-    basicBadgeImg.src = '/src/assets/basicBadge.png';
+    basicBadgeImg.src = '/assets/basicBadge.png';
     const verifiedBadgeImg = new Image();
-    verifiedBadgeImg.src = '/src/assets/verifiedBadge.png';
+    verifiedBadgeImg.src = '/assets/verifiedBadge.png';
     const premiumBadgeImg = new Image();
-    premiumBadgeImg.src = '/src/assets/premiumBadge.png';
+    premiumBadgeImg.src = '/assets/premiumBadge.png';
     const humanMaskImg = new Image();
-    humanMaskImg.src = '/src/assets/profile_human_with_mask.png';
+    humanMaskImg.src = '/assets/profile_human_with_mask.png';
     const failedImg = new Image();
-    failedImg.src = '/src/assets/failed.png';
+    failedImg.src = '/assets/failed.png';
     const shieldImg = new Image();
-    shieldImg.src = '/src/assets/shield.png';
+    shieldImg.src = '/assets/shield.png';
     const walletImg = new Image();
-    walletImg.src = '/src/assets/wallet.png';
+    walletImg.src = '/assets/wallet.png';
     const arenaBg = new Image();
-    arenaBg.src = '/src/assets/white_background.png';
+    arenaBg.src = '/assets/white_background.png';
     const zkProofImg = new Image();
-    zkProofImg.src = '/src/assets/zk_proof_icon.png';
+    zkProofImg.src = '/assets/zk_proof_icon.png';
     const zkSecuredImg = new Image();
-    zkSecuredImg.src = '/src/assets/zk_secured.png';
+    zkSecuredImg.src = '/assets/zk_secured.png';
     
     // MoS Asset Aliases
     const whiteBg = arenaBg;
@@ -356,7 +356,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const sudokuMasks = [];
     for (let i = 1; i <= 9; i++) {
         const img = new Image();
-        img.src = `/src/assets/mask${i}.png`;
+        img.src = `/assets/mask${i}.png`;
         sudokuMasks.push(img);
     }
 
@@ -2008,7 +2008,7 @@ document.addEventListener('DOMContentLoaded', () => {
         div.className = 'palette-item';
         div.dataset.value = i;
         const img = new Image();
-        img.src = `/src/assets/mask${i}.png`;
+        img.src = `/assets/mask${i}.png`;
         div.appendChild(img);
         div.addEventListener('click', () => {
             if (!gameActive || gameType !== 'sudoku' || !selectedCell) return;
